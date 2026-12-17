@@ -4,3 +4,4 @@ Allow: /
 Sitemap: https://privatelesson.co.kr/sitemap.xml
 Sitemap: https://privatelesson.co.kr/sitemap-areas.xml
 Sitemap: https://privatelesson.co.kr/sitemap-schools.xml
+#DaumWebMasterTool:e47840c5fe9a039c1f8f51d4be7e9cacc700701e5133592f62efd9cd21bc33d9:NL+/hHI9BCi+CkEzk7qTug==
