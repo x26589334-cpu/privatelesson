@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://privatelesson.co.kr/sitemap.xml
 Sitemap: https://privatelesson.co.kr/sitemap-areas.xml
+Sitemap: https://privatelesson.co.kr/sitemap-schools.xml
