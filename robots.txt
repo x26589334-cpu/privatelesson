@@ -5,3 +5,20 @@ Sitemap: https://privatelesson.co.kr/sitemap.xml
 Sitemap: https://privatelesson.co.kr/sitemap-areas.xml
 Sitemap: https://privatelesson.co.kr/sitemap-schools.xml
 #DaumWebMasterTool:e47840c5fe9a039c1f8f51d4be7e9cacc700701e5133592f62efd9cd21bc33d9:NL+/hHI9BCi+CkEzk7qTug==
+Sitemap: https://privatelesson.co.kr/sitemap-schools-seoul.xml
+Sitemap: https://privatelesson.co.kr/sitemap-schools-gyeonggi.xml
+Sitemap: https://privatelesson.co.kr/sitemap-schools-incheon.xml
+Sitemap: https://privatelesson.co.kr/sitemap-schools-busan.xml
+Sitemap: https://privatelesson.co.kr/sitemap-schools-daegu.xml
+Sitemap: https://privatelesson.co.kr/sitemap-schools-ulsan.xml
+Sitemap: https://privatelesson.co.kr/sitemap-schools-gyeongnam.xml
+Sitemap: https://privatelesson.co.kr/sitemap-schools-gyeongbuk.xml
+Sitemap: https://privatelesson.co.kr/sitemap-schools-daejeon.xml
+Sitemap: https://privatelesson.co.kr/sitemap-schools-sejong.xml
+Sitemap: https://privatelesson.co.kr/sitemap-schools-chungnam.xml
+Sitemap: https://privatelesson.co.kr/sitemap-schools-chungbuk.xml
+Sitemap: https://privatelesson.co.kr/sitemap-schools-gwangju.xml
+Sitemap: https://privatelesson.co.kr/sitemap-schools-jeonnam.xml
+Sitemap: https://privatelesson.co.kr/sitemap-schools-jeonbuk.xml
+Sitemap: https://privatelesson.co.kr/sitemap-schools-gangwon.xml
+Sitemap: https://privatelesson.co.kr/sitemap-schools-jeju.xml
